@@ -1,0 +1,11 @@
+# Passwords and Secrets
+.env
+.kaggle/
+
+# Virtual Environments
+venv/
+__pycache__/
+
+# Large Data Files (We don't upload databases to GitHub)
+*.csv
+*.sqlite
